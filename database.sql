@@ -1,0 +1,2 @@
+CREATE TABLE IF NOT EXISTS sales (id SERIAL PRIMARY KEY, salesperson VARCHAR(120) NOT NULL, month VARCHAR(20) NOT NULL, revenue NUMERIC(12,2) NOT NULL, deals INTEGER DEFAULT 0);
+INSERT INTO sales (salesperson,month,revenue,deals) VALUES ('Mehul','Jan',42000,8),('Mehul','Feb',51000,10),('Mehul','Mar',68000,13),('Aarav','Jan',31000,6),('Aarav','Feb',39000,7),('Aarav','Mar',47000,9);
