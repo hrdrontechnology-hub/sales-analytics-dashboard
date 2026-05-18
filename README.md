@@ -1,3 +1,3 @@
 # Sales Analytics Dashboard
 
-Sales charts added.
+KPI cards added.
