@@ -1,3 +1,3 @@
 # Sales Analytics Dashboard
 
-Interactive sales charts added.
+KPI summary cards added.
