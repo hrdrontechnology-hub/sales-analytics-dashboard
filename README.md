@@ -1,3 +1,12 @@
 # Sales Analytics Dashboard
 
-Date filters and CSV export added.
+Sales analytics dashboard — React, Chart.js.
+
+## Features
+- Interactive charts
+- KPI cards
+- Filters
+- CSV export
+
+## Stack
+React · Chart.js · Node.js
