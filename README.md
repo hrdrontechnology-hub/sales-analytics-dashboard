@@ -1,3 +1,3 @@
 # Sales Analytics Dashboard
 
-Initial commit.
+Interactive sales charts added.
